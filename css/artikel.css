@@ -1,0 +1,226 @@
+/* About Banner Area dengan Background Gambar */
+.about-banner {
+    background-image: url('../Visit-Srilanka-Web-main/images/sigiriya12.webp');
+    background-size: cover;
+    background-position: center;
+    height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    position: relative;
+    text-align: center;
+}
+
+.about-banner .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+.about-banner .about-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+}
+
+.about-banner h1 {
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.about-banner p {
+    font-size: 18px;
+}
+
+/* Grid Artikel */
+.single-wisata {
+    background: #fff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.single-wisata:hover {
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+}
+
+.single-wisata .thumb {
+    position: relative;
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+}
+
+.single-wisata .thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.single-wisata .details {
+    padding: 15px;
+    text-align: left;
+}
+
+.single-wisata h4 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.single-wisata p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.single-wisata a {
+    color: #007bff;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Pusatkan button "Baca Selengkapnya" */
+/* Pusatkan button "Baca Selengkapnya" */
+.single-wisata .details {
+    display: flex;
+    flex-direction: column; /* Mengatur elemen dalam kolom */
+    justify-content: space-between; /* Membuat jarak antara elemen */
+    align-items: center; /* Memusatkan secara horizontal */
+    padding: 15px;
+    text-align: center;
+}
+
+.single-wisata .details a {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #02673a;
+    color: #fff;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.single-wisata .details a:hover {
+    background-color: #02673a;
+    color: #fff;
+}
+
+
+/* Artikel Unggulan dan Populer */
+h2 {
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.about-banner:hover {
+    background-position: center top;
+    filter: brightness(1.1);
+    transition: filter 0.3s ease, background-position 0.3s ease;
+}
+
+.single-wisata {
+    background: #fff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.single-wisata:hover {
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+    transform: translateY(-5px);
+}
+
+.single-wisata h4 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #333;
+    transition: color 0.3s ease;
+}
+
+.single-wisata:hover h4 {
+    color: #007bff;
+    text-decoration: underline;
+}
+
+.single-wisata .thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.single-wisata:hover .thumb img {
+    transform: scale(1.1);
+    opacity: 0.9;
+}
+
+.about-banner .about-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    display: flex;
+    flex-direction: column; /* Mengatur elemen dalam kolom */
+    justify-content: center;
+    align-items: center;
+    height: 300px; /* Sesuaikan dengan tinggi banner */
+}
+
+.about-banner p {
+    margin-top: 10px; /* Memberikan jarak antara <h1> dan <p> */
+}
+
+/* Mengatur tinggi grid artikel agar seragam */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    align-items: stretch; /* Memastikan semua grid memiliki tinggi yang sama */
+}
+
+/* Memastikan setiap artikel dalam grid memiliki tinggi yang sama */
+.single-wisata {
+    display: flex;
+    flex-direction: column;
+    height: 100%; /* Mengatur tinggi agar semua artikel mengikuti tinggi grid */
+    background: #fff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+/* Memastikan detail dan gambar menyesuaikan tinggi */
+.single-wisata .thumb {
+    flex-grow: 0;
+    flex-shrink: 0;
+    height: 200px;
+    overflow: hidden;
+}
+
+.single-wisata .details {
+    flex-grow: 1; /* Membuat area detail menyesuaikan dengan sisa tinggi */
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Pastikan teks dan tombol berada di dalam ukuran yang sesuai */
+.single-wisata .details a {
+    margin-top: 10px;
+    align-self: center;
+}
+

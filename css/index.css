@@ -1,0 +1,172 @@
+/* Styling untuk container grid */
+#wisata_terfavorit .row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0px; /* Jarak antar kartu */
+}
+
+/* Styling untuk setiap kartu wisata */
+.single-wisata {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    height: 100%; /* Menjaga tinggi kartu agar seragam */
+    display: flex;
+    flex-direction: column;
+}
+
+.single-wisata:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Menjaga gambar di dalam grid dengan ukuran yang sama */
+.single-wisata .thumb img {
+    width: 100%;
+    height: 200px; /* Tetap menjaga tinggi gambar yang sama */
+    object-fit: cover; /* Memastikan gambar tidak terdistorsi */
+}
+
+/* Styling untuk bagian detail */
+.single-wisata .details {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* Menjaga tombol di bawah */
+    height: 100%; /* Membuat area detail tumbuh sesuai tinggi */
+    text-align: center;
+}
+
+.single-wisata .details h4 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.single-wisata .details p {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* Styling untuk tombol "Lihat Detail" */
+.single-wisata .details .primary-btn {
+    padding: 8px 15px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 15px;
+    background-color: #02673a;
+    color: white;
+    text-transform: uppercase;
+    border: none;
+    transition: all 0.3s;
+    display: inline-block;
+    text-align: center;
+}
+
+.single-wisata .details .primary-btn:hover {
+    background-color: #02673a;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    color: #fff;
+    text-decoration: none;
+}
+
+/* Menambahkan efek zoom pada gambar */
+.single-wisata .thumb img {
+    width: 100%;
+    height: 200px; /* Tetap menjaga tinggi gambar yang sama */
+    object-fit: cover; /* Memastikan gambar tidak terdistorsi */
+    transition: transform 0.3s ease; /* Efek transisi zoom */
+}
+
+/* Efek zoom saat hover */
+.single-wisata .thumb img:hover {
+    transform: scale(1.1); /* Zoom in gambar dengan skala 1.1 */
+}
+
+
+/* Menjaga kolom grid tetap responsive */
+@media (max-width: 992px) {
+    .col-lg-4 {
+        flex: 0 0 48%; /* Membuat 2 kolom pada layar medium */
+    }
+}
+
+@media (max-width: 768px) {
+    .col-lg-4 {
+        flex: 0 0 100%; /* Membuat 1 kolom pada layar kecil */
+    }
+}
+
+.heading {
+font-weight: bold;
+}
+
+.btn:hover {
+background: #02673a;
+color: #fff;
+}
+
+.content {
+background-color: #ffffff !important; /* Warna latar belakang putih */
+}
+
+.box.second .content {
+background: none; /* Menghapus latar belakang putih */
+padding: 20px; /* Tambahkan padding agar konten rapi */
+color: white; /* Warna teks */
+text-align: left; /* Memusatkan teks */
+}
+
+.box.second {
+background: linear-gradient(45deg, rgba(0, 0, 0, 0.615), rgba(255, 255, 0, 0)), 
+            url('Visit-Srilanka-Web-Main/images/9arch2.jpg') center/cover no-repeat;
+color: white;
+}
+
+.box.second .content {
+background: transparent !important; /* Paksa latar belakang transparan */
+}
+.box.second .content {
+background: transparent !important; /* Paksa latar belakang transparan */
+}
+
+.box.second .content {
+display: inline-block;
+height: auto; /* Sesuaikan tinggi dengan konten */
+width: auto;
+}
+
+.home-slider .swiper-slide {
+transition: transform 2s ease-in-out, background-size 1s ease-in-out;
+background-position: center;
+background-size: cover;
+}
+
+.home-slider .swiper-slide-active {
+    transform: scale(1.05); /* Efek zoom aktif lebih lembut */
+    background-size: 11000%; /* Zoom effect lebih signifikan */
+}
+
+@media (max-width: 768px) {
+    .home-slider .swiper-slide {
+        transition: none; /* Nonaktifkan transisi untuk layar kecil */
+        transform: scale(1); /* Hindari efek zoom di perangkat kecil */
+        background-size: cover;
+    }
+}
+
+.swiper-pagination-bullet {
+background-color: #02673a; /* Warna pagination default */
+opacity: 0.6; /* Transparansi default untuk pagination */
+transition: opacity 0.3s ease;
+}
+
+.swiper-pagination-bullet-active {
+background-color: #02673a; /* Warna pagination aktif */
+opacity: 1; /* Tidak transparan saat aktif */
+}
+

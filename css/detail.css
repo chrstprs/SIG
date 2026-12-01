@@ -1,0 +1,392 @@
+    /* Banner Area */
+    .about-banner {
+        background-image: url('../Visit-Srilanka-Web-main/images/sigiriya12.webp');
+        background-size: cover;
+        background-position: center;
+        height: 350px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #ffffff;
+        position: relative;
+        text-align: center;
+    }
+    
+.about-banner .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.about-banner .about-content h1 {
+    position: relative;
+    font-size: 2.8em;
+    font-weight: bold;
+    z-index: 1;
+}
+
+
+/* Styling for the comment section */
+.comment-section {
+    margin-top: 30px;
+  }
+  
+  .display-comments {
+    background-color: #f9f9f9;
+    padding: 30px 0;
+  }
+  
+  .comment-card {
+    background-color: #ffffff;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  
+  .comment-card .avatar img {
+    border: 2px solid #ddd;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+  }
+  
+  .comment-body {
+    flex: 1;
+  }
+  
+  .comment-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 5px; /* Reduced space between header and text */
+  }
+  
+  .username {
+    font-size: 2.5em; /* Increased font size for username */
+    font-weight: bold;
+  }
+  
+  .comment-date {
+    font-size: 1.5em; /* Increased font size for comment date */
+    color: #888;
+  }
+  
+  .comment-text {
+    line-height: 1.6;
+    font-size: 1em;
+    margin-top: 5px; /* Reduced space between date/username and comment text */
+  }
+  
+
+  #wisata_terfavorit .row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0px; /* Jarak antar kartu */
+}
+
+/* Styling untuk setiap kartu wisata */
+.single-wisata {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    height: 100%; /* Menjaga tinggi kartu agar seragam */
+    display: flex;
+    flex-direction: column;
+}
+
+.single-wisata:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Menjaga gambar di dalam grid dengan ukuran yang sama */
+.single-wisata .thumb img {
+    width: 100%;
+    height: 200px; /* Tetap menjaga tinggi gambar yang sama */
+    object-fit: cover; /* Memastikan gambar tidak terdistorsi */
+}
+
+/* Styling untuk bagian detail */
+.single-wisata .details {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* Menjaga tombol di bawah */
+    height: 100%; /* Membuat area detail tumbuh sesuai tinggi */
+    text-align: center;
+}
+
+.single-wisata .details h4 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.single-wisata .details p {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* Styling untuk tombol "Lihat Detail" */
+.single-wisata .details .primary-btn {
+    padding: 8px 15px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 15px;
+    background-color: #02673a;
+    color: white;
+    text-transform: uppercase;
+    border: none;
+    transition: all 0.3s;
+    display: inline-block;
+    text-align: center;
+}
+
+.single-wisata .details .primary-btn:hover {
+    background-color: #02673a;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    color: #fff;
+    text-decoration: none;
+}
+
+/* Menambahkan efek zoom pada gambar */
+.single-wisata .thumb img {
+    width: 100%;
+    height: 200px; /* Tetap menjaga tinggi gambar yang sama */
+    object-fit: cover; /* Memastikan gambar tidak terdistorsi */
+    transition: transform 0.3s ease; /* Efek transisi zoom */
+}
+
+/* Efek zoom saat hover */
+.single-wisata .thumb img:hover {
+    transform: scale(1.1); /* Zoom in gambar dengan skala 1.1 */
+}
+
+
+/* Menjaga kolom grid tetap responsive */
+@media (max-width: 992px) {
+    .col-lg-4 {
+        flex: 0 0 48%; /* Membuat 2 kolom pada layar medium */
+    }
+}
+
+@media (max-width: 768px) {
+    .col-lg-4 {
+        flex: 0 0 100%; /* Membuat 1 kolom pada layar kecil */
+    }
+}
+
+    .heading {
+    font-weight: bold;
+    }
+
+    .btn:hover {
+    background: #02673a;
+    color: #fff;
+    }
+/* Tambahan CSS untuk memastikan grid seragam */
+.single-wisata {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%; /* Pastikan tinggi grid seragam */
+}
+
+.single-wisata .thumb {
+    height: 200px; /* Konsisten dengan tinggi gambar */
+}
+
+.single-wisata .details {
+    flex-grow: 1; /* Isi sisa ruang dengan konten details */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.single-wisata .details h4 {
+    min-height: 50px; /* Pastikan heading seragam */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.single-wisata .details p {
+    flex-grow: 1; /* Buat deskripsi memenuhi ruang */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #555;
+}
+
+.single-wisata .details a {
+    margin-top: auto; /* Pindahkan tombol ke bawah */
+    align-self: center;
+}
+
+/* CSS Kustom untuk Swiper */
+.swiper-container {
+    position: relative;
+  }
+  
+  .swiper-button-next, .swiper-button-prev {
+    color: #333;
+    background-color: rgba(255, 255, 255, 0.7);
+    border-radius: 50%;
+    padding: 10px;
+    font-size: 18px;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+  }
+  
+  .swiper-button-next {
+    right: 10px;
+  }
+  
+  .swiper-button-prev {
+    left: 10px;
+  }
+  
+  .swiper-button-next i, .swiper-button-prev i {
+    font-size: 24px;
+    color: #333;
+  }
+
+  /* Styling for the comment section */
+.comment-section {
+    font-size: 1.2em; /* Increase base font size for the entire section */
+    padding: 20px 0;  /* Adjust padding for the section */
+}
+
+/* Styling for form labels */
+.comment-section label {
+    font-size: 1.2em; /* Increase the size of labels */
+    font-weight: bold; /* Make the labels bold */
+}
+
+/* Increase font size and height for input fields and textareas */
+.comment-section .form-control {
+    font-size: 1.1em;  /* Increase font size inside input and textarea */
+    padding: 12px;     /* Increase padding for better spacing */
+    height: 45px;      /* Increase height of input fields */
+}
+
+.comment-section textarea {
+    font-size: 1.1em;  /* Increase font size inside textarea */
+    height: 150px;     /* Increase height for textarea */
+}
+
+/* Styling for the submit button */
+.comment-section .btn {
+    font-size: 1.2em;  /* Make the button text larger */
+    padding: 12px 20px; /* Increase button padding for larger button */
+    border-radius: 5px; /* Slightly round the corners */
+}
+
+/* Optional: Increase the size of the heading */
+.comment-section h3 {
+    font-size: 2em; /* Increase the heading font size */
+    margin-bottom: 20px; /* Adjust spacing after the heading */
+}
+
+/* Desain umum tabel */
+.custom-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background-color: #fff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Shadow ringan untuk tabel */
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.custom-table th, .custom-table td {
+  padding: 15px 20px;
+  text-align: left;
+  font-size: 16px;
+  border-bottom: 1px solid #ddd;
+  transition: background-color 0.3s ease; /* Animasi background ketika hover */
+}
+
+.custom-table th {
+  background-color: #4CAF50;
+  color: white;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.custom-table tr:nth-child(odd) {
+  background-color: #f9f9f9;
+}
+
+.custom-table tr:nth-child(even) {
+  background-color: #f1f1f1;
+}
+
+/* Hover effect untuk baris tabel */
+.custom-table tr:hover {
+  background-color: #e0e0e0;
+  cursor: pointer;
+}
+
+/* Menambahkan border radius pada gambar */
+.image-view img {
+  border-radius: 8px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.image-view img:hover {
+  transform: scale(1.05);
+}
+
+/* Menambahkan padding dan efek pada sel */
+.custom-table td {
+  border-top: 1px solid #ddd;
+}
+
+/* Efek transisi pada gambar */
+.image-view img {
+  transition: transform 0.3s ease;
+}
+
+.image-view img:hover {
+  transform: scale(1.05);
+}
+
+.custom-table th, .custom-table td {
+  font-size: 18px;
+  padding: 15px;
+  text-align: left;
+}
+
+.custom-table th {
+  background-color: #f8f9fc; /* Latar belakang untuk header */
+  color: #070707; /* Warna teks header */
+  font-weight: bold;
+}
+
+.custom-table {
+  border: 1px solid #ddd; /* Border tabel */
+  border-radius: 8px; /* Membuat sudut melengkung */
+}
+
+.custom-table-hover tbody tr:hover {
+  background-color: #f1f1f1; /* Warna saat hover */
+}
